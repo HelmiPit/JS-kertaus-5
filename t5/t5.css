@@ -1,0 +1,69 @@
+body {
+  background-color: #f0f0f0;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 1000px;
+  background-color: white;
+}
+
+th {
+  background-color: #ddd;
+  border-bottom: 1px solid #ccc;
+  font-weight: bold;
+  padding: 12px;
+  text-align: left;
+}
+
+td {
+  border-bottom: 1px solid #ccc;
+  padding: 12px;
+}
+
+tr:not(:first-child) {
+  cursor: pointer;
+}
+
+tr:not(:first-child):hover {
+  background-color: #e8e8e8;
+}
+
+.highlight {
+  background-color: rgb(124, 208, 211);
+}
+
+dialog {
+  border: none;
+  border-radius: 10px;
+  padding: 25px;
+  width: 400px;
+  max-width: 80%;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+dialog h2 {
+  margin-top: 0;
+}
+
+dialog h3 {
+  margin-top: 25px;
+}
+
+dialog p {
+  margin: 8px 0;
+}
+
+dialog button {
+  margin-top: 20px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
