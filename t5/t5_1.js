@@ -59,9 +59,8 @@ function renderRestaurants() {
 
     tr.append(nameTd, addressTd, companyTd, cityTd);
 
-    // When restaurant is clicked
     tr.addEventListener('click', async function () {
-      // Remove highlight from other rows
+
       for (const row of document.querySelectorAll('tr')) {
         row.classList.remove('highlight');
       }
